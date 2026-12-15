@@ -26,3 +26,4 @@ jobs:
         uses: actions/checkout@v4
       - name: 打包
         run: echo "打包阶段，只有 test 成功才执行"
+        # 用于触发一次新流水线
